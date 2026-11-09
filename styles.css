@@ -1,0 +1,146 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #222;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #d62828;
+}
+
+.container > p {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+input {
+    flex: 1;
+    min-width: 180px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #d62828;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a91e1e;
+}
+
+#message {
+    min-height: 24px;
+    color: #c1121f;
+    font-weight: bold;
+}
+
+.history-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.history-header h2 {
+    margin-right: auto;
+}
+
+#battle-count {
+    font-weight: bold;
+}
+
+#clear-all {
+    background: #555;
+}
+
+.battle {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fafafa;
+}
+
+.battle h3 {
+    text-align: center;
+}
+
+.pokemon-pair {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.pokemon {
+    flex: 1;
+    min-width: 180px;
+    text-align: center;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+}
+
+.pokemon img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.pokemon h4 {
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+.remove-button {
+    display: block;
+    margin: 20px auto 0;
+    background: #555;
+}
+
+@media (max-width: 550px) {
+    .container {
+        padding: 18px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input {
+        width: 100%;
+    }
+}
